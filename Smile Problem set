@@ -1,0 +1,15 @@
+ def change(y):
+    # Step 1 split out message
+    word_list = y.split()
+    # Identify the smily face
+    for idx, word in enumerate(word_list):
+        if word == ":)":
+            #replace the smily face
+            word_list[idx] = "🙂"
+    #return your str
+    return " ".join(word_list)
+
+
+user_input = input("Hello there !\n")
+print(change(user_input))
+print("hey how are things")
