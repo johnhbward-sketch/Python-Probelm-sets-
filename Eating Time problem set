@@ -1,0 +1,13 @@
+time = input("What time is it? (HH:MM) ")
+split_time = time.split(":")
+hours_int = int(split_time[0])
+mins = split_time[1]
+
+if 7 <= hours_int <= 8:
+    print(f"Breakfast time! It's {hours_int}:{mins}")
+elif 11 <= hours_int <= 13:
+    print(f"Lunch time! It's {hours_int}:{mins}")
+elif 18 <= hours_int <= 20:
+    print(f"Dinner time! It's {hours_int}:{mins}")
+else:
+    print("No meal scheduled at this time.")
