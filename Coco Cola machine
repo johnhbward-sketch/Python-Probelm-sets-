@@ -1,0 +1,18 @@
+COCA_COLA = 0.50
+total_inserted = 0.0
+
+while total_inserted < COCA_COLA:
+    amount_due = round(COCA_COLA - total_inserted, 2)
+    print(f"Amount due: £{amount_due}")
+    
+    coin_given = float(input("Insert coin: "))
+    
+    if coin_given in [0.05, 0.10, 0.25]:
+        total_inserted = round(total_inserted + coin_given, 2)
+    else:
+        print("Invalid — machine only accepts 5, 10 and 25 cent coins")
+
+change = round(total_inserted - COCA_COLA, 2)
+print(f"Thank you! Here is your Coke 🥤")
+if change > 0:
+    print(f"Your change: £{change}")
